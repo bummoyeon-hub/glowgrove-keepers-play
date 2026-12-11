@@ -83,6 +83,39 @@
     <div class="gk-debug" id="gk-debug"></div>
     <button class="gk-fs" id="gk-fs" title="전체 화면" aria-label="전체 화면"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i></button>
     <script>
+      // page language: ?lang=en|ja|ko → else browser language → Korean. Only the page's own texts (loading, badge); the game build is unchanged.
+      (function () {
+        var q = ""; try { q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase(); } catch (e) {}
+        var b = ((navigator.languages && navigator.languages[0]) || navigator.language || "ko").toLowerCase();
+        var c = q || b, L = c.indexOf("ko") === 0 ? "ko" : (c.indexOf("ja") === 0 ? "ja" : "en");
+        var T = {
+          ko: { title: "등불 수호단", loading: "불러오는 중… ", note: "첫 로딩은 와이파이 환경 권장 (약 68MB · 20~40초 소요)",
+                badge: "iOS 앱스토어 출시 완료 · Android 준비 중", store: "kr", rotate: "화면을 세로로 돌려 주세요", fs: "전체 화면",
+                idb: "저장 공간(IndexedDB)이 응답하지 않아 시작이 멈췄어요. 이 사이트의 다른 탭을 닫거나 브라우저를 다시 연 뒤 새로 고침해 주세요.",
+                stuck: "시작이 멈췄어요 ({0}). 새로 고침해 주세요.", fail: "게임을 불러오지 못했어요. 새로 고침해 주세요." },
+          en: { title: "Lantern Keepers: Glowgrove", loading: "Loading… ", note: "Wi-Fi recommended for the first load (about 68 MB · 20–40 s)",
+                badge: "Free on the App Store (iOS) · Android coming soon", store: "us", rotate: "Please rotate your screen to portrait", fs: "Full screen",
+                idb: "Storage (IndexedDB) is not responding, so the game stopped loading. Close other tabs of this site or restart the browser, then reload.",
+                stuck: "Loading stopped ({0}). Please reload.", fail: "The game could not be loaded. Please reload.",
+                kr: "Game text is in Korean in this web demo · English, Japanese and more in the iOS app" },
+          ja: { title: "Lantern Keepers: Glowgrove", loading: "読み込み中… ", note: "初回の読み込みは Wi-Fi 推奨（約68MB・20〜40秒）",
+                badge: "iOS App Store で無料配信中 · Android 準備中", store: "jp", rotate: "画面を縦向きにしてください", fs: "全画面",
+                idb: "ストレージ（IndexedDB）が応答しないため起動が止まりました。このサイトの他のタブを閉じるか、ブラウザを再起動してから再読み込みしてください。",
+                stuck: "起動が止まりました（{0}）。再読み込みしてください。", fail: "ゲームを読み込めませんでした。再読み込みしてください。",
+                kr: "このウェブ体験版のゲーム内テキストは韓国語です · iOS アプリは日本語対応" }
+        };
+        var t = T[L]; window.GK_LANG = L; window.GK_T = t;
+        document.documentElement.lang = L;
+        function set(sel, v) { var el = document.querySelector(sel); if (el) el.textContent = v; }
+        set(".gk-title", t.title); set("#gk-pct", t.loading + "0%"); set(".gk-note", t.note + (t.kr ? "\n" + t.kr : ""));
+        set(".gk-rotate > div:last-child", t.rotate);
+        var note = document.querySelector(".gk-note"); if (note) note.style.whiteSpace = "pre-line";
+        var badge = document.getElementById("gk-badge");
+        if (badge) { badge.textContent = t.badge; if (badge.href) badge.href = "https://apps.apple.com/" + t.store + "/app/id6837200732"; }
+        var fs = document.getElementById("gk-fs"); if (fs) { fs.title = t.fs; fs.setAttribute("aria-label", t.fs); }
+      })();
+    </script>
+    <script>
       (function () {
         var on = false;   // public build: the box never shows
         var box = null, lines = [], MAX = 400;
@@ -224,7 +257,7 @@
           var v = Math.max(0, Math.min(1, p));
           var steps = Math.floor(v * 20) * 5;            // chunky 5% steps
           fill.style.width = steps + "%";
-          pct.textContent = "불러오는 중… " + Math.round(v * 100) + "%";
+          pct.textContent = window.GK_T.loading + Math.round(v * 100) + "%";
           if (v >= 0.9 && !window.gkStallTimer) window.gkStallTimer = setTimeout(checkStall, 20000);
         }
         // Start watchdog (browser check 11/17): downloads done but no first frame after 20 s -> say why instead of hanging.
@@ -236,8 +269,8 @@
             if (done || window.gkUnity) return; done = true;
             console.error("GK_WEB_STALL " + reason);
             showError(reason === "idb_stuck"
-              ? "저장 공간(IndexedDB)이 응답하지 않아 시작이 멈췄어요. 이 사이트의 다른 탭을 닫거나 브라우저를 다시 연 뒤 새로 고침해 주세요."
-              : "시작이 멈췄어요 (" + reason + "). 새로 고침해 주세요.");
+              ? window.GK_T.idb
+              : window.GK_T.stuck.replace("{0}", reason));
           }
           try {
             var q = indexedDB.open("/idbfs");
@@ -255,7 +288,7 @@
         }
         function showError(msg) {
           errBox.style.display = "block";
-          errBox.textContent = "게임을 불러오지 못했어요. 새로 고침해 주세요.\n" + msg;
+          errBox.textContent = window.GK_T.fail + "\n" + msg;
           pct.textContent = "";
         }
         function banner(msg, type) {
