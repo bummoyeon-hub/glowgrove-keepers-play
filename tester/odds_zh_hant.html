@@ -21,7 +21,7 @@ a { color: #1f5fa8; }
 <body><main>
 <nav class="lang"><a href="odds.html">한국어</a> · <a href="odds_en.html">English</a> · <a href="odds_ja.html">日本語</a> · <a href="odds_zh_hant.html">繁體中文</a> · <a href="odds_zh_hans.html">简体中文</a> · <a href="odds_es.html">Español</a></nav>
 <h1>機率資訊 · Lantern Keepers: Glowgrove</h1>
-<p class="muted">Version odds-2.214f41 · 發布：2026-11-19（韓國時間）</p>
+<p class="muted">Version odds-2.214f41 · 發布：2026-12-12（韓國時間）</p>
 <p class="lead">遊戲中有三種隨機結果：點亮燈塔（裝備）、守護者召喚與限時精選。以下數值表由遊戲資料生成。</p>
 <p class="lead">1.1 免費體驗版的新帳戶起始獲得30張標準守護者召喚票券，與燈塔用的30個燈火分開。付費商店已停用，無法購買票券。</p>
 <ul class="toc"><li><a href="#lighthouse">點亮燈塔</a></li><li><a href="#standard">守護者召喚</a></li><li><a href="#pickup">限時精選</a></li><li><a href="#notes">通用規則</a></li></ul>
@@ -54,6 +54,35 @@ a { color: #1f5fa8; }
 <tr><td>23</td><td class="num">0.00%</td><td class="num">0.80%</td><td class="num">10.00%</td><td class="num">25.20%</td><td class="num">36.00%</td><td class="num">22.00%</td><td class="num">6.00%</td></tr>
 <tr><td>24</td><td class="num">0.00%</td><td class="num">0.40%</td><td class="num">8.00%</td><td class="num">23.60%</td><td class="num">37.00%</td><td class="num">24.00%</td><td class="num">7.00%</td></tr>
 <tr><td>25</td><td class="num">0.00%</td><td class="num">0.00%</td><td class="num">6.00%</td><td class="num">22.00%</td><td class="num">38.00%</td><td class="num">26.00%</td><td class="num">8.00%</td></tr>
+</tbody></table>
+<h3 id="lighthouse-per-item">每件裝備（部位×稀有度）的個別機率</h3>
+<p>下列數值是「一個部位＋一種稀有度」的機率。例：燈塔1階的「普通武器」＝70.00%÷8＝8.7500%。8個部位都相同。物品等級是最高關卡±3之間的7個值，機率相同，若連等級也指定為一個值，需再÷7。</p>
+<table><thead><tr><th>等級</th><th class="num">普通</th><th class="num">高級</th><th class="num">稀有</th><th class="num">史詩</th><th class="num">傳說</th><th class="num">神話</th><th class="num">不朽</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">8.7500%</td><td class="num">3.1250%</td><td class="num">0.6250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>2</td><td class="num">7.5000%</td><td class="num">3.6250%</td><td class="num">1.1875%</td><td class="num">0.1875%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>3</td><td class="num">6.2500%</td><td class="num">4.1250%</td><td class="num">1.7500%</td><td class="num">0.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>4</td><td class="num">5.2500%</td><td class="num">4.3125%</td><td class="num">2.1875%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>5</td><td class="num">4.2500%</td><td class="num">4.5000%</td><td class="num">2.6250%</td><td class="num">1.0000%</td><td class="num">0.1250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>6</td><td class="num">3.5838%</td><td class="num">4.3325%</td><td class="num">2.9163%</td><td class="num">1.3338%</td><td class="num">0.3125%</td><td class="num">0.0213%</td><td class="num">0.0000%</td></tr>
+<tr><td>7</td><td class="num">2.9163%</td><td class="num">4.1675%</td><td class="num">3.2088%</td><td class="num">1.6663%</td><td class="num">0.5000%</td><td class="num">0.0413%</td><td class="num">0.0000%</td></tr>
+<tr><td>8</td><td class="num">2.2500%</td><td class="num">4.0000%</td><td class="num">3.5000%</td><td class="num">2.0000%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td></tr>
+<tr><td>9</td><td class="num">1.8750%</td><td class="num">3.6863%</td><td class="num">3.5625%</td><td class="num">2.2813%</td><td class="num">0.9538%</td><td class="num">0.1375%</td><td class="num">0.0038%</td></tr>
+<tr><td>10</td><td class="num">1.5000%</td><td class="num">3.3750%</td><td class="num">3.6250%</td><td class="num">2.5625%</td><td class="num">1.2188%</td><td class="num">0.2125%</td><td class="num">0.0063%</td></tr>
+<tr><td>11</td><td class="num">1.1250%</td><td class="num">3.0625%</td><td class="num">3.6863%</td><td class="num">2.8438%</td><td class="num">1.4850%</td><td class="num">0.2875%</td><td class="num">0.0100%</td></tr>
+<tr><td>12</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">3.7500%</td><td class="num">3.1250%</td><td class="num">1.7500%</td><td class="num">0.3625%</td><td class="num">0.0125%</td></tr>
+<tr><td>13</td><td class="num">0.5625%</td><td class="num">2.3750%</td><td class="num">3.6250%</td><td class="num">3.3125%</td><td class="num">2.0625%</td><td class="num">0.5313%</td><td class="num">0.0313%</td></tr>
+<tr><td>14</td><td class="num">0.3750%</td><td class="num">2.0000%</td><td class="num">3.5000%</td><td class="num">3.5000%</td><td class="num">2.3750%</td><td class="num">0.7000%</td><td class="num">0.0500%</td></tr>
+<tr><td>15</td><td class="num">0.1875%</td><td class="num">1.6250%</td><td class="num">3.3750%</td><td class="num">3.6875%</td><td class="num">2.6875%</td><td class="num">0.8688%</td><td class="num">0.0688%</td></tr>
+<tr><td>16</td><td class="num">0.0000%</td><td class="num">1.2500%</td><td class="num">3.2500%</td><td class="num">3.8750%</td><td class="num">3.0000%</td><td class="num">1.0375%</td><td class="num">0.0875%</td></tr>
+<tr><td>17</td><td class="num">0.0000%</td><td class="num">1.0000%</td><td class="num">2.9375%</td><td class="num">3.8425%</td><td class="num">3.2813%</td><td class="num">1.2788%</td><td class="num">0.1600%</td></tr>
+<tr><td>18</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.6250%</td><td class="num">3.8125%</td><td class="num">3.5625%</td><td class="num">1.5188%</td><td class="num">0.2313%</td></tr>
+<tr><td>19</td><td class="num">0.0000%</td><td class="num">0.5000%</td><td class="num">2.3125%</td><td class="num">3.7813%</td><td class="num">3.8425%</td><td class="num">1.7600%</td><td class="num">0.3038%</td></tr>
+<tr><td>20</td><td class="num">0.0000%</td><td class="num">0.2500%</td><td class="num">2.0000%</td><td class="num">3.7500%</td><td class="num">4.1250%</td><td class="num">2.0000%</td><td class="num">0.3750%</td></tr>
+<tr><td>21</td><td class="num">0.0000%</td><td class="num">0.2000%</td><td class="num">1.7500%</td><td class="num">3.5500%</td><td class="num">4.2500%</td><td class="num">2.2500%</td><td class="num">0.5000%</td></tr>
+<tr><td>22</td><td class="num">0.0000%</td><td class="num">0.1500%</td><td class="num">1.5000%</td><td class="num">3.3500%</td><td class="num">4.3750%</td><td class="num">2.5000%</td><td class="num">0.6250%</td></tr>
+<tr><td>23</td><td class="num">0.0000%</td><td class="num">0.1000%</td><td class="num">1.2500%</td><td class="num">3.1500%</td><td class="num">4.5000%</td><td class="num">2.7500%</td><td class="num">0.7500%</td></tr>
+<tr><td>24</td><td class="num">0.0000%</td><td class="num">0.0500%</td><td class="num">1.0000%</td><td class="num">2.9500%</td><td class="num">4.6250%</td><td class="num">3.0000%</td><td class="num">0.8750%</td></tr>
+<tr><td>25</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">4.7500%</td><td class="num">3.2500%</td><td class="num">1.0000%</td></tr>
 </tbody></table>
 <p><b>首次燈塔保證</b>: 若帳戶首次10抽沒有傳說或以上物品，第10抽必得傳說武器（每帳戶一次）。</p>
 <h3>屬性欄與數值範圍</h3>
@@ -98,11 +127,29 @@ a { color: #1f5fa8; }
 </tbody></table>
 <p>15位標準守護者：Bandi、Bria、Cheondung、Chorong、Hanui、Iseul、Moru、Muk、Narae、Nox、Riz、Songi、Taeyeop、Ullim、Yeonmu。</p>
 <p><b>保底</b>: 若連續89抽沒有守護者加入，第90抽必有守護者加入。任何加入（包括保底）均將計數器歸零；此計數器與限時精選分開。</p>
+<p><b>每位守護者的個別機率</b>: 加入是從尚未擁有的標準守護者中、碎片是從已擁有的標準守護者中以相同機率決定，因此單一守護者的機率如下（n＝尚未擁有或已擁有的人數）。遊戲內機率表會依你目前的帳號顯示每位守護者的數值。</p>
+<table><thead><tr><th>n</th><th class="num">碎片×3（已擁有 n）</th><th class="num">碎片×6（已擁有 n）</th><th class="num">碎片×15（已擁有 n）</th><th class="num">加入（未擁有 n）</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">60.0000%</td><td class="num">28.0000%</td><td class="num">9.0000%</td><td class="num">3.0000%</td></tr>
+<tr><td>2</td><td class="num">30.0000%</td><td class="num">14.0000%</td><td class="num">4.5000%</td><td class="num">1.5000%</td></tr>
+<tr><td>3</td><td class="num">20.0000%</td><td class="num">9.3333%</td><td class="num">3.0000%</td><td class="num">1.0000%</td></tr>
+<tr><td>4</td><td class="num">15.0000%</td><td class="num">7.0000%</td><td class="num">2.2500%</td><td class="num">0.7500%</td></tr>
+<tr><td>5</td><td class="num">12.0000%</td><td class="num">5.6000%</td><td class="num">1.8000%</td><td class="num">0.6000%</td></tr>
+<tr><td>6</td><td class="num">10.0000%</td><td class="num">4.6667%</td><td class="num">1.5000%</td><td class="num">0.5000%</td></tr>
+<tr><td>7</td><td class="num">8.5714%</td><td class="num">4.0000%</td><td class="num">1.2857%</td><td class="num">0.4286%</td></tr>
+<tr><td>8</td><td class="num">7.5000%</td><td class="num">3.5000%</td><td class="num">1.1250%</td><td class="num">0.3750%</td></tr>
+<tr><td>9</td><td class="num">6.6667%</td><td class="num">3.1111%</td><td class="num">1.0000%</td><td class="num">0.3333%</td></tr>
+<tr><td>10</td><td class="num">6.0000%</td><td class="num">2.8000%</td><td class="num">0.9000%</td><td class="num">0.3000%</td></tr>
+<tr><td>11</td><td class="num">5.4545%</td><td class="num">2.5455%</td><td class="num">0.8182%</td><td class="num">0.2727%</td></tr>
+<tr><td>12</td><td class="num">5.0000%</td><td class="num">2.3333%</td><td class="num">0.7500%</td><td class="num">0.2500%</td></tr>
+<tr><td>13</td><td class="num">4.6154%</td><td class="num">2.1538%</td><td class="num">0.6923%</td><td class="num">0.2308%</td></tr>
+<tr><td>14</td><td class="num">4.2857%</td><td class="num">2.0000%</td><td class="num">0.6429%</td><td class="num">0.2143%</td></tr>
+<tr><td>15</td><td class="num">4.0000%</td><td class="num">1.8667%</td><td class="num">0.6000%</td><td class="num">0.2000%</td></tr>
+</tbody></table>
 <h2 id="pickup">限時精選</h2>
 <p>價格：1抽150月光石，10抽1,500月光石（無折扣）。優先使用召喚票券（1張＝1抽）。10連沒有額外保證；每抽均依下表機率並計入保底。</p>
 <p><b>所有精選活動的保底</b>: 若79抽未出現限定結果（限定守護者或專屬武器），下一抽必得所選的限定目標。每次未出限定結果時加1，出限定結果時歸零。活動結束不會重置，而是繼承到下次限時精選；與標準召喚計數器分開。</p>
 <p><b>復刻</b>: 限定守護者最快於活動結束後120天（4個月）復刻。沒有必須集齊不同結果才能領取的獎勵。</p>
-<h3 id="pickup-0">月食之槍 · 即將開始</h3>
+<h3 id="pickup-0">月食之槍 · 進行中</h3>
 <p>期間：2026-12-03 00:00～2026-12-17 00:00（韓國時間，14天）。限定守護者：月蝕 Nox。隊伍戰力+10%，對首領+14%。</p>
 <table><thead><tr><th>結果</th><th class="num">機率</th><th>獲得內容</th></tr></thead><tbody>
 <tr><td>月蝕 Nox</td><td class="num">0.70%</td><td>月蝕 Nox：加入；若已持有則獲得該守護者30碎片</td></tr>
@@ -111,6 +158,23 @@ a { color: #1f5fa8; }
 <tr><td>碎片×15</td><td class="num">9.00%</td><td>隨機標準守護者的15個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×6</td><td class="num">27.00%</td><td>隨機標準守護者的6個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×3</td><td class="num">60.00%</td><td>隨機標準守護者的3個碎片（各人機率相同；不含限定守護者）</td></tr>
+</tbody></table>
+<table><thead><tr><th>n</th><th class="num">加入（未擁有 n）</th><th class="num">碎片×15（已擁有 n）</th><th class="num">碎片×6（已擁有 n）</th><th class="num">碎片×3（已擁有 n）</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">專屬武器「暗月穿刺槍」：不朽，等級為取得時最高通關關卡+3，並隨最高關卡成長。4條固定屬性：攻擊力＝基準值×20×280%，首領傷害+15%，攻擊力＝基準值×20×30%，暴擊傷害+12%。若弱於現有武器，則轉換為金幣而不裝備。首次取得限定守護者亦獲得外觀「月食之翼」。</p>
 <h3 id="pickup-1">流星雨之夜 · 即將開始</h3>
@@ -123,6 +187,23 @@ a { color: #1f5fa8; }
 <tr><td>碎片×6</td><td class="num">27.00%</td><td>隨機標準守護者的6個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×3</td><td class="num">60.00%</td><td>隨機標準守護者的3個碎片（各人機率相同；不含限定守護者）</td></tr>
 </tbody></table>
+<table><thead><tr><th>n</th><th class="num">加入（未擁有 n）</th><th class="num">碎片×15（已擁有 n）</th><th class="num">碎片×6（已擁有 n）</th><th class="num">碎片×3（已擁有 n）</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">專屬武器「流星弓弦」：不朽，等級為取得時最高通關關卡+3，並隨最高關卡成長。4條固定屬性：攻擊力＝基準值×20×300%，首領傷害+18%，攻擊力＝基準值×20×30%，暴擊傷害+12%。若弱於現有武器，則轉換為金幣而不裝備。首次取得限定守護者亦獲得外觀「流星雨光環」。</p>
 <h3 id="pickup-2">晨火之劍 · 即將開始</h3>
 <p>期間：2026-12-31 00:00～2027-01-14 00:00（韓國時間，14天）。限定守護者：烈焰 Arin。隊伍戰力+18%，對首領+25%。</p>
@@ -134,6 +215,23 @@ a { color: #1f5fa8; }
 <tr><td>碎片×6</td><td class="num">27.00%</td><td>隨機標準守護者的6個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×3</td><td class="num">60.00%</td><td>隨機標準守護者的3個碎片（各人機率相同；不含限定守護者）</td></tr>
 </tbody></table>
+<table><thead><tr><th>n</th><th class="num">加入（未擁有 n）</th><th class="num">碎片×15（已擁有 n）</th><th class="num">碎片×6（已擁有 n）</th><th class="num">碎片×3（已擁有 n）</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">專屬武器「曙火之刃」：不朽，等級為取得時最高通關關卡+3，並隨最高關卡成長。4條固定屬性：攻擊力＝基準值×20×320%，首領傷害+21%，攻擊力＝基準值×20×30%，暴擊傷害+12%。若弱於現有武器，則轉換為金幣而不裝備。首次取得限定守護者亦獲得外觀「晨火之翼」。</p>
 <h3 id="pickup-3">波浪帷幕 · 即將開始</h3>
 <p>期間：2027-01-14 00:00～2027-01-28 00:00（韓國時間，14天）。限定守護者：潮汐 Serin。隊伍戰力+22%，對首領+32%。</p>
@@ -144,6 +242,23 @@ a { color: #1f5fa8; }
 <tr><td>碎片×15</td><td class="num">9.00%</td><td>隨機標準守護者的15個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×6</td><td class="num">27.00%</td><td>隨機標準守護者的6個碎片（各人機率相同；不含限定守護者）</td></tr>
 <tr><td>碎片×3</td><td class="num">60.00%</td><td>隨機標準守護者的3個碎片（各人機率相同；不含限定守護者）</td></tr>
+</tbody></table>
+<table><thead><tr><th>n</th><th class="num">加入（未擁有 n）</th><th class="num">碎片×15（已擁有 n）</th><th class="num">碎片×6（已擁有 n）</th><th class="num">碎片×3（已擁有 n）</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">專屬武器「漲潮鈴杖」：不朽，等級為取得時最高通關關卡+3，並隨最高關卡成長。4條固定屬性：攻擊力＝基準值×20×340%，首領傷害+24%，攻擊力＝基準值×20×30%，暴擊傷害+12%。若弱於現有武器，則轉換為金幣而不裝備。首次取得限定守護者亦獲得外觀「漲潮光環」。</p>
 <h2 id="notes">通用規則</h2>

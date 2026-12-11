@@ -21,7 +21,7 @@ a { color: #1f5fa8; }
 <body><main>
 <nav class="lang"><a href="odds.html">한국어</a> · <a href="odds_en.html">English</a> · <a href="odds_ja.html">日本語</a> · <a href="odds_zh_hant.html">繁體中文</a> · <a href="odds_zh_hans.html">简体中文</a> · <a href="odds_es.html">Español</a></nav>
 <h1>Probabilidades · Lantern Keepers: Glowgrove</h1>
-<p class="muted">Version odds-2.214f41 · Publicado: 2026-11-19 (hora de Corea)</p>
+<p class="muted">Version odds-2.214f41 · Publicado: 2026-12-12 (hora de Corea)</p>
 <p class="lead">En el Juego hay tres resultados aleatorios: encender el faro (equipo), invocar guardianes y selecciones limitadas. Las tablas numéricas se generan a partir de los datos del Juego.</p>
 <p class="lead">Las cuentas nuevas de la versión gratuita de prueba 1.1 reciben 30 boletos de invocación estándar, aparte de las 30 ascuas iniciales del faro. La tienda de pago está desactivada y no se pueden comprar boletos.</p>
 <ul class="toc"><li><a href="#lighthouse">Encender el faro</a></li><li><a href="#standard">Invocación de guardianes</a></li><li><a href="#pickup">Selección limitada</a></li><li><a href="#notes">Reglas generales</a></li></ul>
@@ -54,6 +54,35 @@ a { color: #1f5fa8; }
 <tr><td>23</td><td class="num">0.00%</td><td class="num">0.80%</td><td class="num">10.00%</td><td class="num">25.20%</td><td class="num">36.00%</td><td class="num">22.00%</td><td class="num">6.00%</td></tr>
 <tr><td>24</td><td class="num">0.00%</td><td class="num">0.40%</td><td class="num">8.00%</td><td class="num">23.60%</td><td class="num">37.00%</td><td class="num">24.00%</td><td class="num">7.00%</td></tr>
 <tr><td>25</td><td class="num">0.00%</td><td class="num">0.00%</td><td class="num">6.00%</td><td class="num">22.00%</td><td class="num">38.00%</td><td class="num">26.00%</td><td class="num">8.00%</td></tr>
+</tbody></table>
+<h3 id="lighthouse-per-item">Probabilidad de cada objeto (espacio × rareza)</h3>
+<p>Cada valor es la probabilidad de un espacio concreto con una rareza concreta. Ej.: un arma Común en el nivel 1 del faro = 70,00% ÷ 8 = 8,7500%. Es igual para los 8 espacios. El nivel del objeto es uno de los 7 valores entre la mejor etapa ±3 (con igual probabilidad), así que un nivel exacto es además ÷ 7.</p>
+<table><thead><tr><th>Nivel</th><th class="num">Común</th><th class="num">Poco común</th><th class="num">Raro</th><th class="num">Épico</th><th class="num">Legendario</th><th class="num">Mítico</th><th class="num">Inmortal</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">8.7500%</td><td class="num">3.1250%</td><td class="num">0.6250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>2</td><td class="num">7.5000%</td><td class="num">3.6250%</td><td class="num">1.1875%</td><td class="num">0.1875%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>3</td><td class="num">6.2500%</td><td class="num">4.1250%</td><td class="num">1.7500%</td><td class="num">0.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>4</td><td class="num">5.2500%</td><td class="num">4.3125%</td><td class="num">2.1875%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>5</td><td class="num">4.2500%</td><td class="num">4.5000%</td><td class="num">2.6250%</td><td class="num">1.0000%</td><td class="num">0.1250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>6</td><td class="num">3.5838%</td><td class="num">4.3325%</td><td class="num">2.9163%</td><td class="num">1.3338%</td><td class="num">0.3125%</td><td class="num">0.0213%</td><td class="num">0.0000%</td></tr>
+<tr><td>7</td><td class="num">2.9163%</td><td class="num">4.1675%</td><td class="num">3.2088%</td><td class="num">1.6663%</td><td class="num">0.5000%</td><td class="num">0.0413%</td><td class="num">0.0000%</td></tr>
+<tr><td>8</td><td class="num">2.2500%</td><td class="num">4.0000%</td><td class="num">3.5000%</td><td class="num">2.0000%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td></tr>
+<tr><td>9</td><td class="num">1.8750%</td><td class="num">3.6863%</td><td class="num">3.5625%</td><td class="num">2.2813%</td><td class="num">0.9538%</td><td class="num">0.1375%</td><td class="num">0.0038%</td></tr>
+<tr><td>10</td><td class="num">1.5000%</td><td class="num">3.3750%</td><td class="num">3.6250%</td><td class="num">2.5625%</td><td class="num">1.2188%</td><td class="num">0.2125%</td><td class="num">0.0063%</td></tr>
+<tr><td>11</td><td class="num">1.1250%</td><td class="num">3.0625%</td><td class="num">3.6863%</td><td class="num">2.8438%</td><td class="num">1.4850%</td><td class="num">0.2875%</td><td class="num">0.0100%</td></tr>
+<tr><td>12</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">3.7500%</td><td class="num">3.1250%</td><td class="num">1.7500%</td><td class="num">0.3625%</td><td class="num">0.0125%</td></tr>
+<tr><td>13</td><td class="num">0.5625%</td><td class="num">2.3750%</td><td class="num">3.6250%</td><td class="num">3.3125%</td><td class="num">2.0625%</td><td class="num">0.5313%</td><td class="num">0.0313%</td></tr>
+<tr><td>14</td><td class="num">0.3750%</td><td class="num">2.0000%</td><td class="num">3.5000%</td><td class="num">3.5000%</td><td class="num">2.3750%</td><td class="num">0.7000%</td><td class="num">0.0500%</td></tr>
+<tr><td>15</td><td class="num">0.1875%</td><td class="num">1.6250%</td><td class="num">3.3750%</td><td class="num">3.6875%</td><td class="num">2.6875%</td><td class="num">0.8688%</td><td class="num">0.0688%</td></tr>
+<tr><td>16</td><td class="num">0.0000%</td><td class="num">1.2500%</td><td class="num">3.2500%</td><td class="num">3.8750%</td><td class="num">3.0000%</td><td class="num">1.0375%</td><td class="num">0.0875%</td></tr>
+<tr><td>17</td><td class="num">0.0000%</td><td class="num">1.0000%</td><td class="num">2.9375%</td><td class="num">3.8425%</td><td class="num">3.2813%</td><td class="num">1.2788%</td><td class="num">0.1600%</td></tr>
+<tr><td>18</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.6250%</td><td class="num">3.8125%</td><td class="num">3.5625%</td><td class="num">1.5188%</td><td class="num">0.2313%</td></tr>
+<tr><td>19</td><td class="num">0.0000%</td><td class="num">0.5000%</td><td class="num">2.3125%</td><td class="num">3.7813%</td><td class="num">3.8425%</td><td class="num">1.7600%</td><td class="num">0.3038%</td></tr>
+<tr><td>20</td><td class="num">0.0000%</td><td class="num">0.2500%</td><td class="num">2.0000%</td><td class="num">3.7500%</td><td class="num">4.1250%</td><td class="num">2.0000%</td><td class="num">0.3750%</td></tr>
+<tr><td>21</td><td class="num">0.0000%</td><td class="num">0.2000%</td><td class="num">1.7500%</td><td class="num">3.5500%</td><td class="num">4.2500%</td><td class="num">2.2500%</td><td class="num">0.5000%</td></tr>
+<tr><td>22</td><td class="num">0.0000%</td><td class="num">0.1500%</td><td class="num">1.5000%</td><td class="num">3.3500%</td><td class="num">4.3750%</td><td class="num">2.5000%</td><td class="num">0.6250%</td></tr>
+<tr><td>23</td><td class="num">0.0000%</td><td class="num">0.1000%</td><td class="num">1.2500%</td><td class="num">3.1500%</td><td class="num">4.5000%</td><td class="num">2.7500%</td><td class="num">0.7500%</td></tr>
+<tr><td>24</td><td class="num">0.0000%</td><td class="num">0.0500%</td><td class="num">1.0000%</td><td class="num">2.9500%</td><td class="num">4.6250%</td><td class="num">3.0000%</td><td class="num">0.8750%</td></tr>
+<tr><td>25</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">4.7500%</td><td class="num">3.2500%</td><td class="num">1.0000%</td></tr>
 </tbody></table>
 <p><b>Garantía inicial del faro</b>: Si en las primeras 10 tiradas no sale un objeto Legendario o superior, la décima da un arma Legendaria (una vez por cuenta).</p>
 <h3>Líneas de atributos e intervalos</h3>
@@ -98,11 +127,29 @@ a { color: #1f5fa8; }
 </tbody></table>
 <p>Los 15 guardianes estándar: Bandi, Bria, Cheondung, Chorong, Hanui, Iseul, Moru, Muk, Narae, Nox, Riz, Songi, Taeyeop, Ullim y Yeonmu.</p>
 <p><b>Garantía</b>: Tras 89 tiradas sin incorporación, la tirada 90 incorpora un guardián. Toda incorporación, garantizada o no, reinicia el contador a 0. Es distinto del contador de la selección limitada.</p>
+<p><b>Probabilidad de un guardián concreto</b>: La unión se elige entre los guardianes estándar que aún no tienes y los fragmentos entre los que tienes, con igual probabilidad, así que la probabilidad de un guardián concreto es la de abajo (n = cuántos no tienes / tienes). La tabla del juego muestra el valor exacto de cada guardián para tu cuenta.</p>
+<table><thead><tr><th>n</th><th class="num">Fragmentos ×3 (n que tienes)</th><th class="num">Fragmentos ×6 (n que tienes)</th><th class="num">Fragmentos ×15 (n que tienes)</th><th class="num">Unión (n sin tener)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">60.0000%</td><td class="num">28.0000%</td><td class="num">9.0000%</td><td class="num">3.0000%</td></tr>
+<tr><td>2</td><td class="num">30.0000%</td><td class="num">14.0000%</td><td class="num">4.5000%</td><td class="num">1.5000%</td></tr>
+<tr><td>3</td><td class="num">20.0000%</td><td class="num">9.3333%</td><td class="num">3.0000%</td><td class="num">1.0000%</td></tr>
+<tr><td>4</td><td class="num">15.0000%</td><td class="num">7.0000%</td><td class="num">2.2500%</td><td class="num">0.7500%</td></tr>
+<tr><td>5</td><td class="num">12.0000%</td><td class="num">5.6000%</td><td class="num">1.8000%</td><td class="num">0.6000%</td></tr>
+<tr><td>6</td><td class="num">10.0000%</td><td class="num">4.6667%</td><td class="num">1.5000%</td><td class="num">0.5000%</td></tr>
+<tr><td>7</td><td class="num">8.5714%</td><td class="num">4.0000%</td><td class="num">1.2857%</td><td class="num">0.4286%</td></tr>
+<tr><td>8</td><td class="num">7.5000%</td><td class="num">3.5000%</td><td class="num">1.1250%</td><td class="num">0.3750%</td></tr>
+<tr><td>9</td><td class="num">6.6667%</td><td class="num">3.1111%</td><td class="num">1.0000%</td><td class="num">0.3333%</td></tr>
+<tr><td>10</td><td class="num">6.0000%</td><td class="num">2.8000%</td><td class="num">0.9000%</td><td class="num">0.3000%</td></tr>
+<tr><td>11</td><td class="num">5.4545%</td><td class="num">2.5455%</td><td class="num">0.8182%</td><td class="num">0.2727%</td></tr>
+<tr><td>12</td><td class="num">5.0000%</td><td class="num">2.3333%</td><td class="num">0.7500%</td><td class="num">0.2500%</td></tr>
+<tr><td>13</td><td class="num">4.6154%</td><td class="num">2.1538%</td><td class="num">0.6923%</td><td class="num">0.2308%</td></tr>
+<tr><td>14</td><td class="num">4.2857%</td><td class="num">2.0000%</td><td class="num">0.6429%</td><td class="num">0.2143%</td></tr>
+<tr><td>15</td><td class="num">4.0000%</td><td class="num">1.8667%</td><td class="num">0.6000%</td><td class="num">0.2000%</td></tr>
+</tbody></table>
 <h2 id="pickup">Selección limitada</h2>
 <p>Precio: 1 tirada = 150 piedras lunares; 10 tiradas = 1.500 (sin descuento). Se usan primero los boletos (1 boleto = 1 tirada). La tirada de 10 no tiene garantía adicional; cada resultado usa las probabilidades siguientes y cuenta para la garantía.</p>
 <p><b>Garantía de todos los eventos</b>: Tras 79 tiradas sin resultado limitado (guardián u arma exclusiva), la siguiente da el objetivo limitado elegido. El contador sube con cada resultado no limitado y vuelve a 0 al salir uno limitado. No se reinicia al terminar el evento: pasa al siguiente. Es independiente de la invocación estándar.</p>
 <p><b>Regresos</b>: Un guardián limitado puede regresar como mínimo 120 días (4 meses) después de terminar su evento. Ninguna recompensa exige reunir un conjunto de resultados distintos.</p>
-<h3 id="pickup-0">Lanza del eclipse · Próximo</h3>
+<h3 id="pickup-0">Lanza del eclipse · En curso</h3>
 <p>Periodo: 2026-12-03 00:00–2026-12-17 00:00 (hora de Corea, 14 días). Guardián limitado: Nox del eclipse. Poder del grupo +10%; contra jefes +14%.</p>
 <table><thead><tr><th>Resultado</th><th class="num">Probabilidad</th><th>Lo que obtiene</th></tr></thead><tbody>
 <tr><td>Nox del eclipse</td><td class="num">0.70%</td><td>Nox del eclipse: Se incorpora; si ya lo tiene, recibe 30 fragmentos de ese guardián</td></tr>
@@ -111,6 +158,23 @@ a { color: #1f5fa8; }
 <tr><td>Fragmentos ×15</td><td class="num">9.00%</td><td>15 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×6</td><td class="num">27.00%</td><td>6 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×3</td><td class="num">60.00%</td><td>3 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
+</tbody></table>
+<table><thead><tr><th>n</th><th class="num">Unión (n sin tener)</th><th class="num">Fragmentos ×15 (n que tienes)</th><th class="num">Fragmentos ×6 (n que tienes)</th><th class="num">Fragmentos ×3 (n que tienes)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">Arma exclusiva «Perforador de luna oscura»: Inmortal; nivel = mejor etapa superada al obtenerla +3, y crece con dicha etapa. Cuatro líneas fijas: ATQ = valor base ×20×280%, daño a jefes +15%, ATQ = valor base ×20×30%, daño crítico +12%. Si es peor que su arma actual, se convierte en oro en vez de equiparse. La primera copia del guardián limitado también trae el cosmético «Alas del eclipse».</p>
 <h3 id="pickup-1">Noche de meteoros · Próximo</h3>
@@ -123,6 +187,23 @@ a { color: #1f5fa8; }
 <tr><td>Fragmentos ×6</td><td class="num">27.00%</td><td>6 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×3</td><td class="num">60.00%</td><td>3 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 </tbody></table>
+<table><thead><tr><th>n</th><th class="num">Unión (n sin tener)</th><th class="num">Fragmentos ×15 (n que tienes)</th><th class="num">Fragmentos ×6 (n que tienes)</th><th class="num">Fragmentos ×3 (n que tienes)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">Arma exclusiva «Cuerda de estrella fugaz»: Inmortal; nivel = mejor etapa superada al obtenerla +3, y crece con dicha etapa. Cuatro líneas fijas: ATQ = valor base ×20×300%, daño a jefes +18%, ATQ = valor base ×20×30%, daño crítico +12%. Si es peor que su arma actual, se convierte en oro en vez de equiparse. La primera copia del guardián limitado también trae el cosmético «Aura de lluvia de estrellas».</p>
 <h3 id="pickup-2">Espada del fuego del alba · Próximo</h3>
 <p>Periodo: 2026-12-31 00:00–2027-01-14 00:00 (hora de Corea, 14 días). Guardián limitado: Arin de la llama. Poder del grupo +18%; contra jefes +25%.</p>
@@ -134,6 +215,23 @@ a { color: #1f5fa8; }
 <tr><td>Fragmentos ×6</td><td class="num">27.00%</td><td>6 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×3</td><td class="num">60.00%</td><td>3 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 </tbody></table>
+<table><thead><tr><th>n</th><th class="num">Unión (n sin tener)</th><th class="num">Fragmentos ×15 (n que tienes)</th><th class="num">Fragmentos ×6 (n que tienes)</th><th class="num">Fragmentos ×3 (n que tienes)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">Arma exclusiva «Hoja del alba»: Inmortal; nivel = mejor etapa superada al obtenerla +3, y crece con dicha etapa. Cuatro líneas fijas: ATQ = valor base ×20×320%, daño a jefes +21%, ATQ = valor base ×20×30%, daño crítico +12%. Si es peor que su arma actual, se convierte en oro en vez de equiparse. La primera copia del guardián limitado también trae el cosmético «Alas de fuego del alba».</p>
 <h3 id="pickup-3">Velo de las olas · Próximo</h3>
 <p>Periodo: 2027-01-14 00:00–2027-01-28 00:00 (hora de Corea, 14 días). Guardián limitado: Serin de la marea. Poder del grupo +22%; contra jefes +32%.</p>
@@ -144,6 +242,23 @@ a { color: #1f5fa8; }
 <tr><td>Fragmentos ×15</td><td class="num">9.00%</td><td>15 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×6</td><td class="num">27.00%</td><td>6 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
 <tr><td>Fragmentos ×3</td><td class="num">60.00%</td><td>3 fragmentos de un guardián estándar (igual probabilidad; excluye limitados)</td></tr>
+</tbody></table>
+<table><thead><tr><th>n</th><th class="num">Unión (n sin tener)</th><th class="num">Fragmentos ×15 (n que tienes)</th><th class="num">Fragmentos ×6 (n que tienes)</th><th class="num">Fragmentos ×3 (n que tienes)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">Arma exclusiva «Báculo de campana de marea»: Inmortal; nivel = mejor etapa superada al obtenerla +3, y crece con dicha etapa. Cuatro líneas fijas: ATQ = valor base ×20×340%, daño a jefes +24%, ATQ = valor base ×20×30%, daño crítico +12%. Si es peor que su arma actual, se convierte en oro en vez de equiparse. La primera copia del guardián limitado también trae el cosmético «Aura de marea».</p>
 <h2 id="notes">Reglas generales</h2>

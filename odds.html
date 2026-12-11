@@ -26,8 +26,10 @@ a { color: #1f5fa8; }
 </head>
 <body>
 <main>
+<nav class="lang"><a href="odds.html">한국어</a> · <a href="odds_en.html">English</a> · <a href="odds_ja.html">日本語</a> · <a href="odds_zh_hant.html">繁體中文</a> · <a href="odds_zh_hans.html">简体中文</a> · <a href="odds_es.html">Español</a></nav>
 <h1>확률 정보 · 등불 수호단: 글로우그로브</h1>
-<p class="muted">버전 odds-2.214f41 · 게시일 2026-11-19 (KST) · <a href="odds_en.html">English</a></p>
+<p class="muted">버전 odds-2.95c298 · 게시일 2026-12-12 (KST) · <a href="odds_en.html">English</a></p>
+<p class="lead">1.1 무료 체험판의 새 계정은 상시 수호자 소환권 30장을 받고 시작합니다. 등대 불씨 30개와 별개이며 유료 상점은 꺼져 있어 소환권을 살 수 없습니다.</p>
 <p class="lead">이 게임에서 확률로 결과가 정해지는 것은 아래 세 가지예요: 등대 밝히기(장비), 수호자 소환, 한정 픽업. 이 페이지는 게임에 들어 있는 데이터에서 그대로 만들어지므로 게임 안 확률표와 언제나 같아요.</p>
 <ul class="toc">
   <li><a href="#lighthouse">등대 밝히기</a></li>
@@ -64,6 +66,35 @@ a { color: #1f5fa8; }
 <tr><td>23</td><td class="num">0.00%</td><td class="num">0.80%</td><td class="num">10.00%</td><td class="num">25.20%</td><td class="num">36.00%</td><td class="num">22.00%</td><td class="num">6.00%</td></tr>
 <tr><td>24</td><td class="num">0.00%</td><td class="num">0.40%</td><td class="num">8.00%</td><td class="num">23.60%</td><td class="num">37.00%</td><td class="num">24.00%</td><td class="num">7.00%</td></tr>
 <tr><td>25</td><td class="num">0.00%</td><td class="num">0.00%</td><td class="num">6.00%</td><td class="num">22.00%</td><td class="num">38.00%</td><td class="num">26.00%</td><td class="num">8.00%</td></tr>
+</tbody></table>
+<h3 id="lighthouse-per-item">장비 1종(부위 × 등급)당 개별 확률</h3>
+<p>아래 값은 부위 하나 + 등급 하나의 확률이에요. 예: 등대 1단계에서 「일반 무기」 = 70.00% ÷ 8 = 8.7500%. 8개 부위(무기, 투구, 갑옷, 장갑, 신발, 목걸이, 반지, 등불)가 모두 같아요. 장비 레벨은 최고 스테이지 ±3 안의 7개 값이 같은 확률이라, 레벨까지 하나로 정하면 다시 ÷ 7이에요.</p>
+<table><thead><tr><th>등대</th><th class="num">일반</th><th class="num">고급</th><th class="num">희귀</th><th class="num">영웅</th><th class="num">전설</th><th class="num">신화</th><th class="num">불멸</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">8.7500%</td><td class="num">3.1250%</td><td class="num">0.6250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>2</td><td class="num">7.5000%</td><td class="num">3.6250%</td><td class="num">1.1875%</td><td class="num">0.1875%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>3</td><td class="num">6.2500%</td><td class="num">4.1250%</td><td class="num">1.7500%</td><td class="num">0.3750%</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>4</td><td class="num">5.2500%</td><td class="num">4.3125%</td><td class="num">2.1875%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>5</td><td class="num">4.2500%</td><td class="num">4.5000%</td><td class="num">2.6250%</td><td class="num">1.0000%</td><td class="num">0.1250%</td><td class="num">0.0000%</td><td class="num">0.0000%</td></tr>
+<tr><td>6</td><td class="num">3.5838%</td><td class="num">4.3325%</td><td class="num">2.9163%</td><td class="num">1.3338%</td><td class="num">0.3125%</td><td class="num">0.0213%</td><td class="num">0.0000%</td></tr>
+<tr><td>7</td><td class="num">2.9163%</td><td class="num">4.1675%</td><td class="num">3.2088%</td><td class="num">1.6663%</td><td class="num">0.5000%</td><td class="num">0.0413%</td><td class="num">0.0000%</td></tr>
+<tr><td>8</td><td class="num">2.2500%</td><td class="num">4.0000%</td><td class="num">3.5000%</td><td class="num">2.0000%</td><td class="num">0.6875%</td><td class="num">0.0625%</td><td class="num">0.0000%</td></tr>
+<tr><td>9</td><td class="num">1.8750%</td><td class="num">3.6863%</td><td class="num">3.5625%</td><td class="num">2.2813%</td><td class="num">0.9538%</td><td class="num">0.1375%</td><td class="num">0.0038%</td></tr>
+<tr><td>10</td><td class="num">1.5000%</td><td class="num">3.3750%</td><td class="num">3.6250%</td><td class="num">2.5625%</td><td class="num">1.2188%</td><td class="num">0.2125%</td><td class="num">0.0063%</td></tr>
+<tr><td>11</td><td class="num">1.1250%</td><td class="num">3.0625%</td><td class="num">3.6863%</td><td class="num">2.8438%</td><td class="num">1.4850%</td><td class="num">0.2875%</td><td class="num">0.0100%</td></tr>
+<tr><td>12</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">3.7500%</td><td class="num">3.1250%</td><td class="num">1.7500%</td><td class="num">0.3625%</td><td class="num">0.0125%</td></tr>
+<tr><td>13</td><td class="num">0.5625%</td><td class="num">2.3750%</td><td class="num">3.6250%</td><td class="num">3.3125%</td><td class="num">2.0625%</td><td class="num">0.5313%</td><td class="num">0.0313%</td></tr>
+<tr><td>14</td><td class="num">0.3750%</td><td class="num">2.0000%</td><td class="num">3.5000%</td><td class="num">3.5000%</td><td class="num">2.3750%</td><td class="num">0.7000%</td><td class="num">0.0500%</td></tr>
+<tr><td>15</td><td class="num">0.1875%</td><td class="num">1.6250%</td><td class="num">3.3750%</td><td class="num">3.6875%</td><td class="num">2.6875%</td><td class="num">0.8688%</td><td class="num">0.0688%</td></tr>
+<tr><td>16</td><td class="num">0.0000%</td><td class="num">1.2500%</td><td class="num">3.2500%</td><td class="num">3.8750%</td><td class="num">3.0000%</td><td class="num">1.0375%</td><td class="num">0.0875%</td></tr>
+<tr><td>17</td><td class="num">0.0000%</td><td class="num">1.0000%</td><td class="num">2.9375%</td><td class="num">3.8425%</td><td class="num">3.2813%</td><td class="num">1.2788%</td><td class="num">0.1600%</td></tr>
+<tr><td>18</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.6250%</td><td class="num">3.8125%</td><td class="num">3.5625%</td><td class="num">1.5188%</td><td class="num">0.2313%</td></tr>
+<tr><td>19</td><td class="num">0.0000%</td><td class="num">0.5000%</td><td class="num">2.3125%</td><td class="num">3.7813%</td><td class="num">3.8425%</td><td class="num">1.7600%</td><td class="num">0.3038%</td></tr>
+<tr><td>20</td><td class="num">0.0000%</td><td class="num">0.2500%</td><td class="num">2.0000%</td><td class="num">3.7500%</td><td class="num">4.1250%</td><td class="num">2.0000%</td><td class="num">0.3750%</td></tr>
+<tr><td>21</td><td class="num">0.0000%</td><td class="num">0.2000%</td><td class="num">1.7500%</td><td class="num">3.5500%</td><td class="num">4.2500%</td><td class="num">2.2500%</td><td class="num">0.5000%</td></tr>
+<tr><td>22</td><td class="num">0.0000%</td><td class="num">0.1500%</td><td class="num">1.5000%</td><td class="num">3.3500%</td><td class="num">4.3750%</td><td class="num">2.5000%</td><td class="num">0.6250%</td></tr>
+<tr><td>23</td><td class="num">0.0000%</td><td class="num">0.1000%</td><td class="num">1.2500%</td><td class="num">3.1500%</td><td class="num">4.5000%</td><td class="num">2.7500%</td><td class="num">0.7500%</td></tr>
+<tr><td>24</td><td class="num">0.0000%</td><td class="num">0.0500%</td><td class="num">1.0000%</td><td class="num">2.9500%</td><td class="num">4.6250%</td><td class="num">3.0000%</td><td class="num">0.8750%</td></tr>
+<tr><td>25</td><td class="num">0.0000%</td><td class="num">0.0000%</td><td class="num">0.7500%</td><td class="num">2.7500%</td><td class="num">4.7500%</td><td class="num">3.2500%</td><td class="num">1.0000%</td></tr>
 </tbody></table>
 <p><b>첫 등대 보장</b>: 계정의 첫 10회 안에 전설 이상이 나오지 않으면 10번째 결과는 전설 무기로 정해져요 (계정당 한 번).</p>
 <h3>옵션 줄과 수치</h3>
@@ -108,11 +139,29 @@ a { color: #1f5fa8; }
 </tbody></table>
 <p>상시 수호자 15명: 반디, 브리아, 천둥, 초롱, 하늬, 이슬, 모루, 묵, 나래, 녹스, 리즈, 송이, 태엽, 울림, 연무.</p>
 <p><b>천장</b>: 합류 없이 89회를 소환하면 90번째 결과는 수호자 합류로 정해져요. 합류가 나오면(천장이든 아니든) 횟수는 0부터 다시 세요. 이 횟수는 한정 픽업 천장과 따로예요.</p>
+<p><b>수호자 1명당 개별 확률</b>: 합류는 아직 없는 상시 수호자 중에서, 결정은 가진 상시 수호자 중에서 같은 확률로 정해지므로 수호자 1명의 확률은 아래와 같아요(n = 아직 없는 수 또는 가진 수). 게임 안 확률표에는 지금 내 계정 기준 값이 수호자마다 표시돼요.</p>
+<table><thead><tr><th>n</th><th class="num">수호자 결정 ×3 (가진 수 n)</th><th class="num">수호자 결정 ×6 (가진 수 n)</th><th class="num">수호자 결정 ×15 (가진 수 n)</th><th class="num">합류 (없는 수 n)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">60.0000%</td><td class="num">28.0000%</td><td class="num">9.0000%</td><td class="num">3.0000%</td></tr>
+<tr><td>2</td><td class="num">30.0000%</td><td class="num">14.0000%</td><td class="num">4.5000%</td><td class="num">1.5000%</td></tr>
+<tr><td>3</td><td class="num">20.0000%</td><td class="num">9.3333%</td><td class="num">3.0000%</td><td class="num">1.0000%</td></tr>
+<tr><td>4</td><td class="num">15.0000%</td><td class="num">7.0000%</td><td class="num">2.2500%</td><td class="num">0.7500%</td></tr>
+<tr><td>5</td><td class="num">12.0000%</td><td class="num">5.6000%</td><td class="num">1.8000%</td><td class="num">0.6000%</td></tr>
+<tr><td>6</td><td class="num">10.0000%</td><td class="num">4.6667%</td><td class="num">1.5000%</td><td class="num">0.5000%</td></tr>
+<tr><td>7</td><td class="num">8.5714%</td><td class="num">4.0000%</td><td class="num">1.2857%</td><td class="num">0.4286%</td></tr>
+<tr><td>8</td><td class="num">7.5000%</td><td class="num">3.5000%</td><td class="num">1.1250%</td><td class="num">0.3750%</td></tr>
+<tr><td>9</td><td class="num">6.6667%</td><td class="num">3.1111%</td><td class="num">1.0000%</td><td class="num">0.3333%</td></tr>
+<tr><td>10</td><td class="num">6.0000%</td><td class="num">2.8000%</td><td class="num">0.9000%</td><td class="num">0.3000%</td></tr>
+<tr><td>11</td><td class="num">5.4545%</td><td class="num">2.5455%</td><td class="num">0.8182%</td><td class="num">0.2727%</td></tr>
+<tr><td>12</td><td class="num">5.0000%</td><td class="num">2.3333%</td><td class="num">0.7500%</td><td class="num">0.2500%</td></tr>
+<tr><td>13</td><td class="num">4.6154%</td><td class="num">2.1538%</td><td class="num">0.6923%</td><td class="num">0.2308%</td></tr>
+<tr><td>14</td><td class="num">4.2857%</td><td class="num">2.0000%</td><td class="num">0.6429%</td><td class="num">0.2143%</td></tr>
+<tr><td>15</td><td class="num">4.0000%</td><td class="num">1.8667%</td><td class="num">0.6000%</td><td class="num">0.2000%</td></tr>
+</tbody></table>
 <h2 id="pickup">한정 픽업</h2>
 <p>가격: 1회 달빛석 150, 10회 달빛석 1,500 (1회 가격 × 10, 할인 없음). 소환권이 있으면 1장 = 1회로 먼저 써요. 10회 소환에 따로 보장되는 결과는 없고, 10번의 결과가 각각 아래 확률로 정해져요(천장 횟수는 한 번마다 셈해요).</p>
 <p><b>천장 (공통)</b>: 한정 결과(한정 수호자 또는 전용 무기) 없이 79회를 소환하면 다음 결과는 미리 고른 한정 대상(수호자 또는 무기)으로 정해져요. 횟수는 한정 결과가 아닌 픽업 소환마다 1씩 늘고, 한정 결과가 나오면(천장이든 아니든) 0으로 돌아가요. 배너가 끝나도 횟수는 사라지지 않고 다음 한정 픽업으로 그대로 이어져요. 상시 수호자 소환의 횟수와는 따로예요.</p>
 <p><b>복각</b>: 복각은 이 배너가 끝나고 최소 4개월(120일) 뒤에만 열려요. 여러 종류를 모두 모아야 받는 보상은 없어요.</p>
-<h3 id="pickup-pickup_eclipse">월식의 창 · 예정</h3>
+<h3 id="pickup-pickup_eclipse">월식의 창 · 진행 중</h3>
 <p>기간: 2026-12-03 00:00 ~ 2026-12-17 00:00 (KST, 14일). 한정 수호자: 월식의 녹스 · 그믐달 창기사. 파티 전투력 +10% · 보스 상대 +14%.</p>
 <table><thead><tr><th>결과</th><th class="num">확률</th><th>내용</th></tr></thead><tbody>
 <tr><td>월식의 녹스</td><td class="num">0.70%</td><td>월식의 녹스 합류. 이미 있으면 그 수호자의 결정 30개</td></tr>
@@ -121,6 +170,24 @@ a { color: #1f5fa8; }
 <tr><td>수호자 결정 ×15</td><td class="num">9.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 15개</td></tr>
 <tr><td>수호자 결정 ×6</td><td class="num">27.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 6개</td></tr>
 <tr><td>수호자 결정 ×3</td><td class="num">60.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 3개</td></tr>
+</tbody></table>
+<p><b>수호자 1명당 개별 확률</b>: 합류는 아직 없는 상시 수호자 중에서, 결정은 가진 상시 수호자 중에서 같은 확률로 정해지므로 수호자 1명의 확률은 아래와 같아요(n = 아직 없는 수 또는 가진 수). 게임 안 확률표에는 지금 내 계정 기준 값이 수호자마다 표시돼요.</p>
+<table><thead><tr><th>n</th><th class="num">합류 (없는 수 n)</th><th class="num">수호자 결정 ×15 (가진 수 n)</th><th class="num">수호자 결정 ×6 (가진 수 n)</th><th class="num">수호자 결정 ×3 (가진 수 n)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">전용 무기 「그믐 꿰뚫는 창」: 불멸 등급, 레벨 = 얻은 때의 최고 스테이지 + 3, 이후 최고 스테이지를 따라 함께 성장. 옵션 4줄 고정: 공격력 = 기준치 × 20(불멸 배수) × 280%, 보스 피해 +15%, 공격력 = 기준치 × 20 × 30%, 치명타 피해 +12%. 지금 무기보다 약하면 장착하지 않고 금화로 바뀌어요. 첫 한정 수호자 합류 때 외형 「월식 날개」도 함께 받아요.</p>
 <h3 id="pickup-pickup_meteor">유성우의 밤 · 예정</h3>
@@ -133,6 +200,24 @@ a { color: #1f5fa8; }
 <tr><td>수호자 결정 ×6</td><td class="num">27.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 6개</td></tr>
 <tr><td>수호자 결정 ×3</td><td class="num">60.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 3개</td></tr>
 </tbody></table>
+<p><b>수호자 1명당 개별 확률</b>: 합류는 아직 없는 상시 수호자 중에서, 결정은 가진 상시 수호자 중에서 같은 확률로 정해지므로 수호자 1명의 확률은 아래와 같아요(n = 아직 없는 수 또는 가진 수). 게임 안 확률표에는 지금 내 계정 기준 값이 수호자마다 표시돼요.</p>
+<table><thead><tr><th>n</th><th class="num">합류 (없는 수 n)</th><th class="num">수호자 결정 ×15 (가진 수 n)</th><th class="num">수호자 결정 ×6 (가진 수 n)</th><th class="num">수호자 결정 ×3 (가진 수 n)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">전용 무기 「별똥 활시위」: 불멸 등급, 레벨 = 얻은 때의 최고 스테이지 + 3, 이후 최고 스테이지를 따라 함께 성장. 옵션 4줄 고정: 공격력 = 기준치 × 20(불멸 배수) × 300%, 보스 피해 +18%, 공격력 = 기준치 × 20 × 30%, 치명타 피해 +12%. 지금 무기보다 약하면 장착하지 않고 금화로 바뀌어요. 첫 한정 수호자 합류 때 외형 「유성우 오라」도 함께 받아요.</p>
 <h3 id="pickup-pickup_phoenix">새벽불의 검 · 예정</h3>
 <p>기간: 2026-12-31 00:00 ~ 2027-01-14 00:00 (KST, 14일). 한정 수호자: 불꽃의 아린 · 새벽불 검사. 파티 전투력 +18% · 보스 상대 +25%.</p>
@@ -144,6 +229,24 @@ a { color: #1f5fa8; }
 <tr><td>수호자 결정 ×6</td><td class="num">27.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 6개</td></tr>
 <tr><td>수호자 결정 ×3</td><td class="num">60.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 3개</td></tr>
 </tbody></table>
+<p><b>수호자 1명당 개별 확률</b>: 합류는 아직 없는 상시 수호자 중에서, 결정은 가진 상시 수호자 중에서 같은 확률로 정해지므로 수호자 1명의 확률은 아래와 같아요(n = 아직 없는 수 또는 가진 수). 게임 안 확률표에는 지금 내 계정 기준 값이 수호자마다 표시돼요.</p>
+<table><thead><tr><th>n</th><th class="num">합류 (없는 수 n)</th><th class="num">수호자 결정 ×15 (가진 수 n)</th><th class="num">수호자 결정 ×6 (가진 수 n)</th><th class="num">수호자 결정 ×3 (가진 수 n)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
+</tbody></table>
 <p class="muted">전용 무기 「새벽불 검」: 불멸 등급, 레벨 = 얻은 때의 최고 스테이지 + 3, 이후 최고 스테이지를 따라 함께 성장. 옵션 4줄 고정: 공격력 = 기준치 × 20(불멸 배수) × 320%, 보스 피해 +21%, 공격력 = 기준치 × 20 × 30%, 치명타 피해 +12%. 지금 무기보다 약하면 장착하지 않고 금화로 바뀌어요. 첫 한정 수호자 합류 때 외형 「새벽불 날개」도 함께 받아요.</p>
 <h3 id="pickup-pickup_tide">물결의 장막 · 예정</h3>
 <p>기간: 2027-01-14 00:00 ~ 2027-01-28 00:00 (KST, 14일). 한정 수호자: 물결의 세린 · 조수 무녀. 파티 전투력 +22% · 보스 상대 +32%.</p>
@@ -154,6 +257,24 @@ a { color: #1f5fa8; }
 <tr><td>수호자 결정 ×15</td><td class="num">9.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 15개</td></tr>
 <tr><td>수호자 결정 ×6</td><td class="num">27.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 6개</td></tr>
 <tr><td>수호자 결정 ×3</td><td class="num">60.00%</td><td>가진 상시 수호자 중 하나(같은 확률, 한정 수호자 제외)에게 결정 3개</td></tr>
+</tbody></table>
+<p><b>수호자 1명당 개별 확률</b>: 합류는 아직 없는 상시 수호자 중에서, 결정은 가진 상시 수호자 중에서 같은 확률로 정해지므로 수호자 1명의 확률은 아래와 같아요(n = 아직 없는 수 또는 가진 수). 게임 안 확률표에는 지금 내 계정 기준 값이 수호자마다 표시돼요.</p>
+<table><thead><tr><th>n</th><th class="num">합류 (없는 수 n)</th><th class="num">수호자 결정 ×15 (가진 수 n)</th><th class="num">수호자 결정 ×6 (가진 수 n)</th><th class="num">수호자 결정 ×3 (가진 수 n)</th></tr></thead><tbody>
+<tr><td>1</td><td class="num">2.3000%</td><td class="num">9.0000%</td><td class="num">27.0000%</td><td class="num">60.0000%</td></tr>
+<tr><td>2</td><td class="num">1.1500%</td><td class="num">4.5000%</td><td class="num">13.5000%</td><td class="num">30.0000%</td></tr>
+<tr><td>3</td><td class="num">0.7667%</td><td class="num">3.0000%</td><td class="num">9.0000%</td><td class="num">20.0000%</td></tr>
+<tr><td>4</td><td class="num">0.5750%</td><td class="num">2.2500%</td><td class="num">6.7500%</td><td class="num">15.0000%</td></tr>
+<tr><td>5</td><td class="num">0.4600%</td><td class="num">1.8000%</td><td class="num">5.4000%</td><td class="num">12.0000%</td></tr>
+<tr><td>6</td><td class="num">0.3833%</td><td class="num">1.5000%</td><td class="num">4.5000%</td><td class="num">10.0000%</td></tr>
+<tr><td>7</td><td class="num">0.3286%</td><td class="num">1.2857%</td><td class="num">3.8571%</td><td class="num">8.5714%</td></tr>
+<tr><td>8</td><td class="num">0.2875%</td><td class="num">1.1250%</td><td class="num">3.3750%</td><td class="num">7.5000%</td></tr>
+<tr><td>9</td><td class="num">0.2556%</td><td class="num">1.0000%</td><td class="num">3.0000%</td><td class="num">6.6667%</td></tr>
+<tr><td>10</td><td class="num">0.2300%</td><td class="num">0.9000%</td><td class="num">2.7000%</td><td class="num">6.0000%</td></tr>
+<tr><td>11</td><td class="num">0.2091%</td><td class="num">0.8182%</td><td class="num">2.4545%</td><td class="num">5.4545%</td></tr>
+<tr><td>12</td><td class="num">0.1917%</td><td class="num">0.7500%</td><td class="num">2.2500%</td><td class="num">5.0000%</td></tr>
+<tr><td>13</td><td class="num">0.1769%</td><td class="num">0.6923%</td><td class="num">2.0769%</td><td class="num">4.6154%</td></tr>
+<tr><td>14</td><td class="num">0.1643%</td><td class="num">0.6429%</td><td class="num">1.9286%</td><td class="num">4.2857%</td></tr>
+<tr><td>15</td><td class="num">0.1533%</td><td class="num">0.6000%</td><td class="num">1.8000%</td><td class="num">4.0000%</td></tr>
 </tbody></table>
 <p class="muted">전용 무기 「밀물 방울 지팡이」: 불멸 등급, 레벨 = 얻은 때의 최고 스테이지 + 3, 이후 최고 스테이지를 따라 함께 성장. 옵션 4줄 고정: 공격력 = 기준치 × 20(불멸 배수) × 340%, 보스 피해 +24%, 공격력 = 기준치 × 20 × 30%, 치명타 피해 +12%. 지금 무기보다 약하면 장착하지 않고 금화로 바뀌어요. 첫 한정 수호자 합류 때 외형 「밀물 오라」도 함께 받아요.</p>
 <h2 id="notes">공통 기준</h2>
